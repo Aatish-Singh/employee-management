@@ -1,12 +1,16 @@
 package com.aatish.employee.service;
+import java.util.List;
 import com.aatish.employee.dto.DepartmentDto;
 public interface DepartmentService {
-    DepartmentDto getAllDepartment();
 
     DepartmentDto addDepartment(DepartmentDto departmentDto);
 
-    DepartmentDto updateDepartment(long department_id, DepartmentDto departmentDto);
+    DepartmentDto getDepartment(Long id);
+    
+    List<DepartmentDto> getAllDepartments();
+    
+    DepartmentDto updateDepartment(Long departmentId, DepartmentDto departmentDto);
 
-    void deleteDepartment(long id );
+    void deleteDepartment(Long departmentId );
     
 }

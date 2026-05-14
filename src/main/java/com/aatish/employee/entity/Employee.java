@@ -38,38 +38,43 @@ public class Employee {
         // getter and setter
     }
 
-    public long getId(){
+    public long getId() {
         return id;
     }
-    public void setId(long id){
-        this.id=id;
+
+    public void setId(long id) {
+        this.id = id;
     }
 
-    public String getFirstName(){
+    public String getFirstName() {
         return firstName;
     }
-    public void setFirstName(String firstName){
-        this.firstName=firstName;
+
+    public void setFirstName(String firstName) {
+        this.firstName = firstName;
     }
 
-    public String getLastName(){
+    public String getLastName() {
         return lastName;
     }
-    public void setLastName(String lastName){
-        this.lastName= lastName;
+
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
     }
 
-    public String getEmail(){
+    public String getEmail() {
         return email;
     }
-    public void setEmail(String email){
-        this.email=email;
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 
-    public Department getDepartment(){
+    public Department getDepartment() {
         return department;
     }
-    public void setDepartment(Department department){
-        this.department=department;
+
+    public void setDepartment(Department department) {
+        this.department = department;
     }
 }

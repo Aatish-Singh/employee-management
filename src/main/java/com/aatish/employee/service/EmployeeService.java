@@ -10,7 +10,7 @@ public interface EmployeeService {
 
     // List<EmployeeDto> getAllEmployee();//global List
 
-    EmployeeDto updateEmployeeById(long id, EmployeeDto employeeDto);
+    EmployeeDto updateEmployee(Long departmentId,Long employeeId, EmployeeDto employeeDto);
 
-    void deleteEmployeeById(long id);
+    void deleteEmployeeById(Long DepartmentId, Long emplyeeId);
 }
